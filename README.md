@@ -4,7 +4,7 @@
 
 An unofficial community presenter guide built from public GitHub Docs. This is not GitHub-endorsed. Product facts were checked December 27, 2026; connectors are in public preview and may change. Verify against current documentation before presenting.
 
-Planned live site: https://sueslam.github.io/copilot-connectors-demo-v2/ (publication pending).
+Live site: https://sueslam.github.io/copilot-connectors-demo-v2/.
 
 ## Run the six-minute demo
 
